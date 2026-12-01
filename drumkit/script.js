@@ -16,7 +16,7 @@ document.addEventListener("keydown",function(event){
     let btnName = event.key.toLowerCase()
     let audio = document.querySelector('#'+btnName)
 if(audio!==null){
-    audio.currentTime=0;w
+    audio.currentTime=0;
     audio.play();
 }
 
